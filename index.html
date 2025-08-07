@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viweport" content="width=device-width, initial-scale=1.0">
+  <title>MY PORTFOLIO</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+  <header class="header">
+    <a href="#" class="logo">Portfolio</a>
+    <i class="bx bx-menu" id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Jyoti Patil</h1>
+      <h3>And I'm a <span>Software Developer</span></h3>
+      <p>
+        I design and build beautiful, interactive websites that not only look great but also deliver an
+        excellent user experience. With a keen eye for detail and a love for problem-solving, I strive to create
+        digital experiences that leave a lasting impression.
+      </p>
+      <div class="social-media">
+        <a href="https://www.linkedin.com/in/jyoti-patil-b07837250?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="bx bxl-linkedin"></i></a>
+        
+        <a href="https://github.com/jyoti12-patil"><i class="bx bxl-github"></i></a>
+
+      </div>
+      <a href="https://drive.google.com/file/d/1zPHwm_NQO813b0GhLD_q9HdCDcA-_LM7/view?usp=drive_link" class="btn">Download CV</a>
+
+    </div>
+    <div class="home-img">
+      <img src="./images/sticker.png" alt="Jyoti Patil Sticker" class="sticker-img">
+
+    </div>
+
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="./images/about.png" alt="">
+    </div>
+    <div class="about-content">
+      <h2 class="heading">About<span>Me</span></h2>
+      <h3>Software Developer</h3>
+      <P>I’m Jyoti Patil, someone who genuinely enjoys building things with code. I believe technology should feel
+        easy and intuitive, so I focus on making websites that are simple, beautiful, and enjoyable to use.
+        Every project is a chance to learn, improve, and create something meaningful. I'm always eager to learn
+        and adapt, continuously striving to stay ahead in the fast-evolving tech landscape.</P>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <section class="education" id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-box">
+      <div class="education-item animate fade-in-up">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>Sinhgad Institute Of Research & Business Administration, Pune | 2023 – 2025</p>
+        <p>Specializing in software development, algorithms, and data structures.</p>
+        <ul class="achievements">
+          <li>🏆 College Topper (Rank 1)</li>
+        </ul>
+      </div>
+
+      <div class="education-item animate fade-in-up delay-1">
+        <h3>Bachelor of Computer Science (Entire) (BCS)</h3>
+        <p>Shivraj College Gadhinglaj | 2020 – 2023</p>
+        <p>Graduated with distinction. Built projects in web development and Java.</p>
+        <ul class="achievements">
+          <li>🥇 Top 5 Rank Holder</li>
+        </ul>
+      </div>
+
+
+    </div>
+  </section>
+
+  <section class="projects-section" id="projects">
+    <h2>🚀 Projects I've Built</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>🎬 Movie Search App</h3>
+        <p>Search and discover movies with cast, ratings & posters using React and MovieDB API.</p>
+        <div class="tags">
+          <span>React</span><span>MovieDB API</span>
+        </div>
+        <div class="buttons">
+          <a href="https://jspmoviesearch.netlify.app/" target="_blank">Live Demo</a>
+          <a href="https://github.com/jyoti12-patil/Movie-Search-App" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>📺 YouTube Summarizer</h3>
+        <p>Summarizes long YouTube videos using Gemini AI with a simple URL paste.</p>
+        <div class="tags">
+          <span>Gemini API</span><span>React</span>
+        </div>
+        <div class="buttons">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="https://github.com/jyoti12-patil/Youtube-Summerizer-Using-AI" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>📝 Blog App</h3>
+        <p>A modern blog platform with auth, CRUD, likes, comments and Text-to-speech generator.</p>
+        <div class="tags">
+          <span>Next.js</span><span>MongoDB</span>
+        </div>
+        <div class="buttons">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="https://github.com/jyoti12-patil/Blog-App" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>🎨 Text-to-Image Generator</h3>
+        <p>Converts text prompts into AI-generated images using modern synthesis APIs.</p>
+        <div class="tags">
+          <span>AI/ML</span><span>React</span>
+        </div>
+        <div class="buttons">
+          <a href="https://harmonious-fenglisu-fbf219.netlify.app/" target="_blank">Live Demo</a>
+          <a href="https://github.com/jyoti12-patil/text-to-image-generator" target="_blank">GitHub</a>
+        </div>
+      </div>
+      <div class="skills-wrapper"></div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Certifications Section -->
+  <section class="cert1" id="certifications" style="padding: 60px 20px; ">
+    <h2 class="cert">🎓 Certifications</h2>
+    <div class="cert-container">
+
+      <!-- Example Certificate -->
+      <div class="cert-card">
+        <i class="fas fa-code cert-icon"></i>
+        <h3>Full Stack Web Development</h3>
+        <a href="https://drive.google.com/file/d/1g65PztZ2d6WJ-S7fsfSgq9a7WHCZLorK/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-brain cert-icon"></i>
+        <h3>Python with Data Science (NPTEL)</h3>
+
+        <a href="https://drive.google.com/file/d/1g4BMiY9VxLIFjg0KVlnm88XMRBKUQcOF/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+
+      <div class="cert-card">
+        <i class="fab fa-google cert-icon"></i>
+        <h3>Google Cloud Foundations (NPTEL)</h3>
+        <span class="badge">Elite</span>
+        <a href="https://drive.google.com/file/d/1g9xUKjYBVq2Gjwdb5UpYmodVJ0wXppoR/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+
+      <div class="cert-card">
+        <i class="fab fa-aws cert-icon"></i>
+        <h3>AWS Solution Architect (Forage)</h3>
+        <a href="https://drive.google.com/file/d/1EBMqZd8pAGTI0DU-lFsjkxCEqzVRqBwg/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-laptop-code cert-icon"></i>
+        <h3>Developer & Tech – Accenture (Forage)</h3>
+        <a href="https://drive.google.com/file/d/1gQGMydQhWk3t8dHdX_mXmlkchqhx8uda/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-cogs cert-icon"></i>
+        <h3>Advanced Software Engg – Walmart (Forage)</h3>
+        <a href="https://drive.google.com/file/d/1g6yotL807_A-J_7TvvbKDvIqdLM8KEaW/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="view-btn">View Certificate</a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal for Lightbox -->
+  <div id="certModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <p><a id="fullLink" href="#" target="_blank">Open in new tab</a></p>
+  </div>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <form id="contact-form">
+        <h2>Contact Me</h2>
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" name="title" placeholder="Subject" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="status-message"></p>
+      </form>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-container">
+
+
+     
+      <div class="footer-links">
+       
+
+      <p class="footer-tagline">Made with ❤️ passion & clean code</p>
+      <p>© 2025 Jyoti Patil. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+
+
+
+</body>
+<script src="https://kit.fontawesome.com/a2d4a1d0ae.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script>
+  AOS.init();
+</script>
+<script>
+  function openModal(src) {
+    const modal = document.getElementById("certModal");
+    const img = document.getElementById("modalImg");
+    const link = document.getElementById("fullLink");
+
+    img.src = src;
+    link.href = src;
+    modal.style.display = "block";
+  }
+
+  window.addEventListener('scroll', function () {
+    const skills = document.querySelectorAll('.skill-fill');
+    const triggerBottom = window.innerHeight * 0.9;
+
+    skills.forEach(skill => {
+      const skillTop = skill.getBoundingClientRect().top;
+
+      if (skillTop < triggerBottom) {
+        if (skill.classList.contains('html')) skill.style.width = '90%';
+        if (skill.classList.contains('css')) skill.style.width = '85%';
+        if (skill.classList.contains('js')) skill.style.width = '80%';
+        if (skill.classList.contains('react')) skill.style.width = '75%';
+        if (skill.classList.contains('java')) skill.style.width = '95%';
+      }
+    });
+  });
+
+
+  // Initialize EmailJS with your User ID (public key)
+  (function () {
+    emailjs.init("p3H43Tfdc18AwBZH2"); // 🔁 Replace with your actual EmailJS Public Key
+  })();
+
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const statusMessage = document.getElementById('status-message');
+    statusMessage.innerText = "Sending...";
+    statusMessage.style.color = "#555";
+
+    emailjs.sendForm('service_rhzwadv', 'template_7zaf7im', this)
+      .then(function () {
+        // Success
+        statusMessage.innerText = "✅ Message sent successfully!";
+        statusMessage.style.color = "green";
+
+        // Clear inputs
+        document.getElementById('contact-form').reset();
+      }, function (error) {
+        // Failure
+        console.log('EmailJS Error:', error);
+        statusMessage.innerText = "❌ Failed to send message. Please try again.";
+        statusMessage.style.color = "red";
+      });
+  });
+
+
+
+</script>
+
+
+
+</html>
